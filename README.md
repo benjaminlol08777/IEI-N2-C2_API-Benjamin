@@ -1,4 +1,5 @@
-# IEI-N2-C2_API-Benjamin
+# IEI-N2-C2_API-Benjamin Carmona
+
 
 Este proyecto consume [JSONPlaceholder](https://jsonplaceholder.typicode.com), una API pública de prueba. Permite practicar solicitudes HTTP con distintos grupos de datos.
 
